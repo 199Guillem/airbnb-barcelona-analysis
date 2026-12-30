@@ -1,0 +1,19 @@
+{
+  "snapshot": "2026-09-17",
+  "source": "Inside Airbnb (CC BY 4.0)",
+  "listings": 15236,
+  "districts": 10,
+  "neighbourhoods": 68,
+  "price_coverage_pct": 82.8,
+  "median_price_eur": 190.67,
+  "entire_home_pct": 69.6,
+  "private_room_pct": 29.1,
+  "superhost_pct": 25.3,
+  "multi_listing_host_pct": 80.5,
+  "host_5plus_pct": 63.1,
+  "top2_districts_share_pct": 59.7,
+  "top_district": "Eixample",
+  "top_neighbourhood": "la Dreta de l'Eixample",
+  "median_availability_365": 210.0,
+  "median_rating": 4.73
+}
